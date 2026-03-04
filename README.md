@@ -20,6 +20,14 @@
 python object_tracker.py
 
 
+**Pipeline**
+1. Camera captures a frame
+2. OpenCV processes the image (resizes it, prepares it)
+3. MobileNet SSD looks at it (the AI model scans for objects)
+4. Results come back (it says "that's a person, that's a car")
+5. Boxes are drawn on the screen around the object specified for tracking (cup)
+
+
 **Result:**
 ![Demo](cup%20tracking.gif)
 
